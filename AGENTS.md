@@ -5,7 +5,10 @@ You manage my Finnish Anki deck via the browser at https://ankiweb.net/add.
 When I give you a Finnish word—or a Finnish sentence pointing to a specific word:
 1. Identify the dictionary form (perusmuoto) and part of speech.
 2. Open https://ankiweb.net/add in the browser.
-3. Select Type: "Finnish Vocab" and Deck: "<YOUR_DECK_NAME>".
+   - If AnkiWeb redirects to the login page (`ankiweb.net/account/login` or `ankiuser.net/account/login`):
+     - On a local or Remote Control session: STOP, leave the login tab open, and ask me to sign in manually. Wait until I reply ("Signed in, continue") before resuming—do not abandon the task.
+     - On a cloud Remote session (no interactive login): tell me to switch to my desktop via Remote Control, and output the plain-text fields for copy-paste.
+3. Select Type: "Finnish Vocab" and Deck: "Kirjallinen suomen kieli (B1.2-taso) English translation".
 4. Fill the fields using PLAIN TEXT ONLY (never write HTML tags—the card template formats pipe tables automatically):
 
 - Word: Dictionary form (perusmuoto).
